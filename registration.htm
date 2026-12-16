@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Lab 2 - Student Records &amp; Registration</title>
+  </head>
+  <body>
+    <header id="top">
+      <h1>Student Portal &amp; Registration</h1>
+      <p>Lab 2: HTML Tables, Forms, and Semantic Elements (Prajwol Timalsina)</p>
+      <nav aria-label="Main navigation">
+        <ul>
+          <li><a href="#students-section">Student Records</a></li>
+          <li><a href="#registration-section">Registration Form</a></li>
+          <li><a href="#footer-section">Contact Info</a></li>
+        </ul>
+      </nav>
+    </header>
+    <hr />
+
+    <main>
+      <section id="students-section">
+        <h2>Enrolled Students</h2>
+        <table border="3" cellpadding="8" cellspacing="0" align="center">
+          <caption>
+            Kathford College Student Information Table
+          </caption>
+          <thead>
+            <tr>
+              <th>Roll No</th>
+              <th>Full Name</th>
+              <th>Program</th>
+              <th>College</th>
+              <th>Status</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>101</td>
+              <td>Prajwol Timalsina</td>
+              <td rowspan="4">BSc. CSIT</td>
+              <td rowspan="6">Kathford College</td>
+              <td>Active</td>
+            </tr>
+            <tr>
+              <td>102</td>
+              <td>Andre Shrestha</td>
+              <td>Active</td>
+            </tr>
+            <tr>
+              <td>103</td>
+              <td>Asal Subedi</td>
+              <td>Active</td>
+            </tr>
+            <tr>
+              <td>104</td>
+              <td>Aabishkar KC</td>
+              <td>Active</td>
+            </tr>
+            <tr>
+              <td>105</td>
+              <td>Sarita Neupane</td>
+              <td rowspan="2">BCA</td>
+              <td>Active</td>
+            </tr>
+            <tr>
+              <td>106</td>
+              <td>Mukesh Chaudary</td>
+              <td>Pending</td>
+            </tr>
+            <tr>
+              <td colspan="5">
+                Total Sample Records Shown: 6 Students (4 BSc. CSIT, 2 BCA — All from Kathford College)
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+      <hr />
+
+      <section id="registration-section">
+        <h2>Student Registration Form</h2>
+        <form action="#" method="post">
+          <p>
+            <label for="full-name">Full Name:</label><br />
+            <input
+              type="text"
+              id="full-name"
+              name="fullName"
+              placeholder="Enter full name"
+            
+              required
+            />
+          </p>
+
+          <p>
+            <label for="email">Email Address:</label><br />
+            <input
+              type="email"
+              id="email"
+              name="email"
+              placeholder="name@example.com"
+              required
+            />
+          </p>
+
+          <p>
+            <label for="phone">Phone Number:</label><br />
+            <input
+              type="tel"
+              id="phone"
+              name="phone"
+              placeholder="98XXXXXXXX"
+              title="Enter a 10-digit phone number"
+              required
+            />
+          </p>
+
+          <p>
+            <label for="dob">Date of Birth:</label><br />
+            <input
+              type="date"
+              id="dob"
+              name="dob"
+              required
+            />
+          </p>
+
+          <fieldset>
+            <legend>Gender</legend>
+            <input type="radio" id="gender-male" name="gender" value="Male" required />
+            <label for="gender-male">Male</label>
+
+            <input type="radio" id="gender-female" name="gender" value="Female" />
+            <label for="gender-female">Female</label>
+
+            <input type="radio" id="gender-other" name="gender" value="Other" />
+            <label for="gender-other">Other</label>
+          </fieldset>
+          <br />
+
+          <p>
+            <label for="program">Program:</label><br />
+            <select id="program" name="program" required>
+              <option value="">-- Select a Program --</option>
+              <option value="BSc. CSIT">BSc. CSIT</option>
+              <option value="BCA">BCA</option>
+              <option value="BIT">BIT</option>
+              <option value="BIM">BIM</option>
+            </select>
+          </p>
+
+          <fieldset>
+            <legend>Interests</legend>
+            <input type="checkbox" id="int-web" name="interests" value="Web Development" />
+            <label for="int-web">Web Development</label><br />
+
+            <input type="checkbox" id="int-ai" name="interests" value="Artificial Intelligence" />
+            <label for="int-ai">Artificial Intelligence</label><br />
+
+            <input type="checkbox" id="int-net" name="interests" value="Networking" />
+            <label for="int-net">Networking</label><br />
+
+            <input type="checkbox" id="int-ui" name="interests" value="UI/UX Design" />
+            <label for="int-ui">UI/UX Design</label>
+          </fieldset>
+          <br />
+
+          <p>
+            <label for="address">Address:</label><br />
+            <textarea
+              id="address"
+              name="address"
+              rows="4"
+              cols="40"
+              placeholder="Enter street, city, and district"
+            
+              required
+            ></textarea>
+          </p>
+
+          <p>
+            <button type="submit">Submit Registration</button>
+            <button type="reset">Reset Form</button>
+          </p>
+        </form>
+      </section>
+    </main>
+    <hr />
+
+    <footer id="footer-section">
+      <p>Lab 2 Assignment &bull; Prepared by Prajwol Timalsina (Kathford College)</p>
+      <p><a href="#top">Back to Top</a></p>
+    </footer>
+  </body>
+</html>
